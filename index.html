@@ -591,19 +591,20 @@
 
       // 1C. MODEL 3D KENDARAAN (.glb dari Sketchfab / Tripo / Meshy)
       // targetLength : panjang kendaraan dalam meter
-      // rotY         : koreksi arah hadap depan (0 | Math.PI | Math.PI/2 | -Math.PI/2)
+      //          : koreksi arah hadap depan (0 | Math.PI | Math.PI/2 | -Math.PI/2)
       // autoBrakeGlow: true = tambahkan cahaya lampu rem merah otomatis di belakang model .glb
       autoBrakeGlow: true,
       models: {
+        models: {
         player: {
           url: "./assets/models/motor_pemain.glb",
           targetLength: 2.05,
-          rotY: 0,
+          rotY: Math.PI,      // <--- UBAH ANGKA 0 INI JADI Math.PI
         },
         car: {
           url: "./assets/models/mobil_1.glb",
           targetLength: 4.45,
-          rotY: 0,
+          rotY: Math.PI,      // <--- UBAH ANGKA 0 INI JADI Math.PI / 2
         },
         angkot: {
           url: "./assets/models/angkot.glb",
